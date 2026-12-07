@@ -5,10 +5,10 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/danielgtmn/ablage/memstore"
-	"github.com/danielgtmn/bote"
-	"github.com/danielgtmn/bote/channels/capture"
-	"github.com/danielgtmn/bote/outbox"
+	"github.com/ownlabs-dev/ablage/memstore"
+	"github.com/ownlabs-dev/bote"
+	"github.com/ownlabs-dev/bote/channels/capture"
+	"github.com/ownlabs-dev/bote/outbox"
 )
 
 func Example() {

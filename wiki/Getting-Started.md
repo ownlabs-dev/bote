@@ -1,8 +1,10 @@
 # Getting started
 
 ```sh
-go get github.com/danielgtmn/bote@latest
+go get github.com/ownlabs-dev/bote@latest
 ```
+
+The module moved from `github.com/danielgtmn/bote` to `github.com/ownlabs-dev/bote`. v0.1.0 stays available under the old path; from v0.2.0 on, require the new one and change the imports. The code is the same.
 
 ## Send one mail
 
@@ -27,7 +29,7 @@ err = ch.Send(ctx, bote.Message{
 
 ## Send reliably, in the background
 
-Put the outbox in front. It needs an [ablage](https://github.com/danielgtmn/ablage) store; usually the one your app uses anyway:
+Put the outbox in front. It needs an [ablage](https://github.com/ownlabs-dev/ablage) store; usually the one your app uses anyway:
 
 ```go
 db, _ := sql.Open("sqlite", "app.db?_pragma=foreign_keys(1)&_pragma=busy_timeout(10000)&_pragma=journal_mode(WAL)&_txlock=immediate")
@@ -59,7 +61,7 @@ gw.Send(ctx, bote.Message{Channel: "chat", To: []string{"#ops"}, Text: "deploy d
 
 ## With sesam
 
-[sesam](https://github.com/danielgtmn/sesam) asks the app to deliver its mails (reset links, verification) through `Config.SendEmail`:
+[sesam](https://github.com/ownlabs-dev/sesam) asks the app to deliver its mails (reset links, verification) through `Config.SendEmail`:
 
 ```go
 SendEmail: func(ctx context.Context, e sesam.Email) error {

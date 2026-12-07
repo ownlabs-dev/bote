@@ -7,10 +7,10 @@ generated: { by: claude-code/claude-opus-5-5, at: 2026-12-01T01:30:00Z }
 stale_after: 2027-03-01
 sources:
   - id: commits-yml
-    resource: https://github.com/danielgtmn/bote/blob/main/.github/workflows/commits.yml
+    resource: https://github.com/ownlabs-dev/bote/blob/main/.github/workflows/commits.yml
     title: "commits workflow"
   - id: commit-type-sh
-    resource: https://github.com/danielgtmn/bote/blob/main/scripts/commit-type.sh
+    resource: https://github.com/ownlabs-dev/bote/blob/main/scripts/commit-type.sh
     title: "scripts/commit-type.sh"
 ---
 

@@ -5,7 +5,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/danielgtmn/panzerschrank"
+	"github.com/ownlabs-dev/panzerschrank"
 )
 
 // Secret is a credential a channel needs, such as an SMTP password or an

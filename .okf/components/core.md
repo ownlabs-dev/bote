@@ -7,16 +7,16 @@ generated: { by: claude-code/claude-opus-5-5, at: 2026-12-01T01:30:00Z }
 stale_after: 2027-03-01
 sources:
   - id: bote-go
-    resource: https://github.com/danielgtmn/bote/blob/main/bote.go
+    resource: https://github.com/ownlabs-dev/bote/blob/main/bote.go
     title: "bote.go"
   - id: gateway-go
-    resource: https://github.com/danielgtmn/bote/blob/main/gateway.go
+    resource: https://github.com/ownlabs-dev/bote/blob/main/gateway.go
     title: "gateway.go"
   - id: errors-go
-    resource: https://github.com/danielgtmn/bote/blob/main/errors.go
+    resource: https://github.com/ownlabs-dev/bote/blob/main/errors.go
     title: "errors.go"
   - id: secret-go
-    resource: https://github.com/danielgtmn/bote/blob/main/secret.go
+    resource: https://github.com/ownlabs-dev/bote/blob/main/secret.go
     title: "secret.go"
 ---
 

@@ -2,13 +2,13 @@
 type: Go Package
 title: "Capture channel (channels/capture)"
 description: "Keeps messages in memory for tests and development; can be told to fail and waited on."
-resource: https://github.com/danielgtmn/bote/tree/main/channels/capture
+resource: https://github.com/ownlabs-dev/bote/tree/main/channels/capture
 tags: [component, channel, testing]
 generated: { by: claude-code/claude-opus-5-5, at: 2026-12-01T01:30:00Z }
 stale_after: 2027-03-01
 sources:
   - id: capture-go
-    resource: https://github.com/danielgtmn/bote/blob/main/channels/capture/capture.go
+    resource: https://github.com/ownlabs-dev/bote/blob/main/channels/capture/capture.go
     title: "channels/capture/capture.go"
 ---
 

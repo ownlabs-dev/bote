@@ -12,10 +12,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/danielgtmn/ablage/memstore"
-	"github.com/danielgtmn/bote"
-	"github.com/danielgtmn/bote/channels/mail"
-	"github.com/danielgtmn/bote/outbox"
+	"github.com/ownlabs-dev/ablage/memstore"
+	"github.com/ownlabs-dev/bote"
+	"github.com/ownlabs-dev/bote/channels/mail"
+	"github.com/ownlabs-dev/bote/outbox"
 )
 
 // mailpitEnv holds "<smtp host:port>,<http base URL>" of a Mailpit, see

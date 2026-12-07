@@ -4,10 +4,10 @@
 // implements one small interface, Sender, so the app does not care whether a
 // message goes out at once, through a Gateway with several channels, or
 // through the Outbox (bote/outbox), which stores it in the app's database
-// (github.com/danielgtmn/ablage) and retries until it is delivered.
+// (github.com/ownlabs-dev/ablage) and retries until it is delivered.
 //
 // Credentials for channels are Secrets: plain values for development, or
-// sealed with github.com/danielgtmn/panzerschrank so the database or the
+// sealed with github.com/ownlabs-dev/panzerschrank so the database or the
 // configuration only ever holds ciphertext (see Sealed).
 //
 //	smtp, err := mail.New(mail.Config{

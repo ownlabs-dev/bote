@@ -13,11 +13,11 @@ value is in three places, and the rest is borrowed:
   the `Gateway` (routes by `Message.Channel`, hooks around every send) and
   by the `Outbox`. Code that sends does not know which one it has.
 - **The outbox** (`outbox/`): messages stored in the app's database through
-  [ablage](https://github.com/danielgtmn/ablage) (`~/Development/ablage`
+  [ablage](https://github.com/ownlabs-dev/ablage) (`~/Development/ablage`
   locally), sent in the background with retries and leases, optionally
   sealed.
 - **Credentials as `bote.Secret`**, plain or sealed with
-  [panzerschrank](https://github.com/danielgtmn/panzerschrank)
+  [panzerschrank](https://github.com/ownlabs-dev/panzerschrank)
   (`~/Development/panzerschrank`), revealed on every connect.
 
 The SMTP conversation is [go-mail](https://github.com/wneessen/go-mail):
@@ -25,9 +25,9 @@ bote never speaks SMTP itself, and a channel for another service should
 likewise use that service's protocol through a small, well-kept library or
 plain `net/http`.
 
-Its sibling packages: [sesam](https://github.com/danielgtmn/sesam)
+Its sibling packages: [sesam](https://github.com/ownlabs-dev/sesam)
 (authentication; its `Config.SendEmail` is a natural place for
-`outbox.Send`), [depot](https://github.com/danielgtmn/depot) (blobs).
+`outbox.Send`), [depot](https://github.com/ownlabs-dev/depot) (blobs).
 
 ## Layout
 
@@ -142,7 +142,7 @@ explicitly.
 - **Releases are made by hand from `main`:** run the Release workflow
   (`gh workflow run release.yml --ref main`). It tags the next version
   computed from the commits (`fix:` patch, `feat:` minor, `!` major) and
-  publishes a GitHub release. Apps then `go get github.com/danielgtmn/bote@vX.Y.Z`.
+  publishes a GitHub release. Apps then `go get github.com/ownlabs-dev/bote@vX.Y.Z`.
   There is no release branch. A pushed version is permanent (the Go module
   proxy keeps it), so release on purpose, not on every merge.
 - Update the wiki (and README where it covers the same) in the same PR as
