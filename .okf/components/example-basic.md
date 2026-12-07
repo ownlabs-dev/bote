@@ -7,7 +7,7 @@ generated: { by: claude-code/claude-opus-5-5, at: 2026-12-01T01:30:00Z }
 stale_after: 2027-03-01
 sources:
   - id: main-go
-    resource: https://github.com/danielgtmn/bote/blob/main/examples/basic/main.go
+    resource: https://github.com/ownlabs-dev/bote/blob/main/examples/basic/main.go
     title: "examples/basic/main.go"
 ---
 

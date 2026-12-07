@@ -28,7 +28,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/danielgtmn/bote"
+	"github.com/ownlabs-dev/bote"
 	gomail "github.com/wneessen/go-mail"
 )
 

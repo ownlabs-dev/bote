@@ -4,7 +4,7 @@ Thanks for helping. bote is small on purpose, so a short heads-up before larger 
 
 ## Before you start
 
-- **Bugs and concrete features:** [issues](https://github.com/danielgtmn/bote/issues/new/choose). For anything bigger than a small fix, comment on the issue (or open one) first, so we can agree on the approach.
+- **Bugs and concrete features:** [issues](https://github.com/ownlabs-dev/bote/issues/new/choose). For anything bigger than a small fix, comment on the issue (or open one) first, so we can agree on the approach.
 - **Security problems:** never in public, see [SECURITY.md](SECURITY.md).
 
 ## Setting up

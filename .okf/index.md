@@ -6,8 +6,8 @@ okf_version: "0.2"
 
 Knowledge about bote for maintainers and coding agents: what the parts are,
 why they are built this way, and how work is done. User documentation lives
-in [`wiki/`](https://github.com/danielgtmn/bote/tree/main/wiki); rules for
-agents in [AGENTS.md](https://github.com/danielgtmn/bote/blob/main/AGENTS.md).
+in [`wiki/`](https://github.com/ownlabs-dev/bote/tree/main/wiki); rules for
+agents in [AGENTS.md](https://github.com/ownlabs-dev/bote/blob/main/AGENTS.md).
 
 # Start here
 

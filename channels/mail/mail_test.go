@@ -10,10 +10,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/danielgtmn/bote"
-	"github.com/danielgtmn/bote/channels/mail"
-	"github.com/danielgtmn/bote/internal/smtptest"
-	"github.com/danielgtmn/panzerschrank"
+	"github.com/ownlabs-dev/bote"
+	"github.com/ownlabs-dev/bote/channels/mail"
+	"github.com/ownlabs-dev/bote/internal/smtptest"
+	"github.com/ownlabs-dev/panzerschrank"
 )
 
 func msg() bote.Message {

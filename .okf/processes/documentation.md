@@ -7,10 +7,10 @@ generated: { by: claude-code/claude-opus-5-5, at: 2026-12-01T01:30:00Z }
 stale_after: 2027-03-01
 sources:
   - id: wiki-yml
-    resource: https://github.com/danielgtmn/bote/blob/main/.github/workflows/wiki.yml
+    resource: https://github.com/ownlabs-dev/bote/blob/main/.github/workflows/wiki.yml
     title: "wiki workflow"
   - id: skills-readme
-    resource: https://github.com/danielgtmn/bote/blob/main/.claude/skills/README.md
+    resource: https://github.com/ownlabs-dev/bote/blob/main/.claude/skills/README.md
     title: ".claude/skills/README.md"
 ---
 

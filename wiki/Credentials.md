@@ -13,7 +13,7 @@ Channels call `Reveal` each time they connect. The plain value is not kept in th
 | | |
 |---|---|
 | `bote.Plain(s)` | a fixed value, e.g. from an environment variable |
-| `bote.Sealed(box, sealed, name)` | a value sealed with [panzerschrank](https://github.com/danielgtmn/panzerschrank) (`box.SealString(pw, name)`), opened on every `Reveal` |
+| `bote.Sealed(box, sealed, name)` | a value sealed with [panzerschrank](https://github.com/ownlabs-dev/panzerschrank) (`box.SealString(pw, name)`), opened on every `Reveal` |
 | `bote.SecretFunc(f)` | anything else, e.g. read the current sealed value from your settings table and open it |
 
 All of them print as `[secret]` with `%v`, `%+v`, `%#v` and `%s`; `mail.Config` prints without the password.

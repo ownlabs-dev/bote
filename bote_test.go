@@ -8,9 +8,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/danielgtmn/bote"
-	"github.com/danielgtmn/bote/channels/capture"
-	"github.com/danielgtmn/panzerschrank"
+	"github.com/ownlabs-dev/bote"
+	"github.com/ownlabs-dev/bote/channels/capture"
+	"github.com/ownlabs-dev/panzerschrank"
 )
 
 func msg() bote.Message {

@@ -29,11 +29,11 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/danielgtmn/ablage/sqlstore"
-	"github.com/danielgtmn/bote"
-	"github.com/danielgtmn/bote/channels/mail"
-	"github.com/danielgtmn/bote/outbox"
-	"github.com/danielgtmn/panzerschrank"
+	"github.com/ownlabs-dev/ablage/sqlstore"
+	"github.com/ownlabs-dev/bote"
+	"github.com/ownlabs-dev/bote/channels/mail"
+	"github.com/ownlabs-dev/bote/outbox"
+	"github.com/ownlabs-dev/panzerschrank"
 	_ "modernc.org/sqlite"
 )
 

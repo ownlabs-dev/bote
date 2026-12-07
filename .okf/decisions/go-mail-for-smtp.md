@@ -7,10 +7,10 @@ generated: { by: claude-code/claude-opus-5-5, at: 2026-12-01T01:30:00Z }
 stale_after: 2027-03-01
 sources:
   - id: c-dfb3de0
-    resource: https://github.com/danielgtmn/bote/commit/dfb3de0
+    resource: https://github.com/ownlabs-dev/bote/commit/dfb3de0
     title: "feat: message gateway with mail channel, outbox and sealed credentials"
   - id: mail-go
-    resource: https://github.com/danielgtmn/bote/blob/main/channels/mail/mail.go
+    resource: https://github.com/ownlabs-dev/bote/blob/main/channels/mail/mail.go
     title: "channels/mail/mail.go"
 ---
 

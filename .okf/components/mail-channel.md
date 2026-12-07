@@ -2,16 +2,16 @@
 type: Go Package
 title: "Mail channel (channels/mail)"
 description: "SMTP delivery on top of go-mail: builds the mail, reveals the password per send, sorts errors into permanent and temporary."
-resource: https://github.com/danielgtmn/bote/tree/main/channels/mail
+resource: https://github.com/ownlabs-dev/bote/tree/main/channels/mail
 tags: [component, channel, smtp]
 generated: { by: claude-code/claude-opus-5-5, at: 2026-12-01T01:30:00Z }
 stale_after: 2027-03-01
 sources:
   - id: mail-go
-    resource: https://github.com/danielgtmn/bote/blob/main/channels/mail/mail.go
+    resource: https://github.com/ownlabs-dev/bote/blob/main/channels/mail/mail.go
     title: "channels/mail/mail.go"
   - id: mail-test-go
-    resource: https://github.com/danielgtmn/bote/blob/main/channels/mail/mail_test.go
+    resource: https://github.com/ownlabs-dev/bote/blob/main/channels/mail/mail_test.go
     title: "channels/mail/mail_test.go"
 ---
 

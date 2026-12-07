@@ -1,7 +1,7 @@
 // Package outbox queues messages in the app's database and delivers them in
 // the background, retrying with growing pauses until the channel accepts
 // them or they fail for good. The queue is a table in an ablage store
-// (github.com/danielgtmn/ablage: SQLite, Postgres, or memory for tests), so
+// (github.com/ownlabs-dev/ablage: SQLite, Postgres, or memory for tests), so
 // it survives restarts and can be filled in the same transaction as the
 // app's own data.
 //
@@ -26,7 +26,7 @@
 // with the same Message.ID (for mail, the same Message-ID header).
 //
 // With Config.Box, messages are stored sealed with
-// github.com/danielgtmn/panzerschrank, so reset links and other contents
+// github.com/ownlabs-dev/panzerschrank, so reset links and other contents
 // cannot be read from a copy of the database.
 package outbox
 
@@ -39,9 +39,9 @@ import (
 	"math/rand/v2"
 	"time"
 
-	"github.com/danielgtmn/ablage"
-	"github.com/danielgtmn/bote"
-	"github.com/danielgtmn/panzerschrank"
+	"github.com/ownlabs-dev/ablage"
+	"github.com/ownlabs-dev/bote"
+	"github.com/ownlabs-dev/panzerschrank"
 )
 
 // Table is the name of the outbox table.

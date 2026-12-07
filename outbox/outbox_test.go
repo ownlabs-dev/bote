@@ -9,12 +9,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/danielgtmn/ablage"
-	"github.com/danielgtmn/bote"
-	"github.com/danielgtmn/bote/channels/capture"
-	"github.com/danielgtmn/bote/internal/testdb"
-	"github.com/danielgtmn/bote/outbox"
-	"github.com/danielgtmn/panzerschrank"
+	"github.com/ownlabs-dev/ablage"
+	"github.com/ownlabs-dev/bote"
+	"github.com/ownlabs-dev/bote/channels/capture"
+	"github.com/ownlabs-dev/bote/internal/testdb"
+	"github.com/ownlabs-dev/bote/outbox"
+	"github.com/ownlabs-dev/panzerschrank"
 )
 
 var ctx = context.Background()

@@ -110,14 +110,14 @@ jobs:
         # outside internal/testdb and examples/ may import them.
         run: |
           extra="$(go mod edit -json | jq -r '.Require // [] | .[] | select(.Indirect | not) | .Path' \
-            | grep -vxE 'github.com/danielgtmn/(ablage|panzerschrank)|github.com/wneessen/go-mail|github.com/jackc/pgx/v5|modernc.org/sqlite|golang.org/x/.*' || true)"
+            | grep -vxE 'github.com/ownlabs-dev/(ablage|panzerschrank)|github.com/wneessen/go-mail|github.com/jackc/pgx/v5|modernc.org/sqlite|golang.org/x/.*' || true)"
           if [ -n "$extra" ]; then
             echo "::error::New direct dependencies need a reason in AGENTS.md first. Found:"
             echo "$extra"
             exit 1
           fi
           leaking="$(go list -f '{{.ImportPath}}: {{join .Imports " "}}' ./... \
-            | grep -vE '^github.com/danielgtmn/bote/(internal/testdb|examples/)' \
+            | grep -vE '^github.com/ownlabs-dev/bote/(internal/testdb|examples/)' \
             | grep -E 'jackc/pgx|modernc.org/sqlite' || true)"
           if [ -n "$leaking" ]; then
             echo "::error::A package imports a database driver outside tests and examples:"

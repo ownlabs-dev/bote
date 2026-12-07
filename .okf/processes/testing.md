@@ -7,13 +7,13 @@ generated: { by: claude-code/claude-opus-5-5, at: 2026-12-01T01:30:00Z }
 stale_after: 2027-03-01
 sources:
   - id: makefile
-    resource: https://github.com/danielgtmn/bote/blob/main/Makefile
+    resource: https://github.com/ownlabs-dev/bote/blob/main/Makefile
     title: "Makefile"
   - id: ci-yml
-    resource: https://github.com/danielgtmn/bote/blob/main/.github/workflows/ci.yml
+    resource: https://github.com/ownlabs-dev/bote/blob/main/.github/workflows/ci.yml
     title: "CI workflow"
   - id: test-services-sh
-    resource: https://github.com/danielgtmn/bote/blob/main/scripts/test-services.sh
+    resource: https://github.com/ownlabs-dev/bote/blob/main/scripts/test-services.sh
     title: "scripts/test-services.sh"
 ---
 

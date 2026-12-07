@@ -7,10 +7,10 @@ generated: { by: claude-code/claude-opus-5-5, at: 2026-12-01T01:30:00Z }
 stale_after: 2027-03-01
 sources:
   - id: outbox-go
-    resource: https://github.com/danielgtmn/bote/blob/main/outbox/outbox.go
+    resource: https://github.com/ownlabs-dev/bote/blob/main/outbox/outbox.go
     title: "outbox/outbox.go"
   - id: mail-go
-    resource: https://github.com/danielgtmn/bote/blob/main/channels/mail/mail.go
+    resource: https://github.com/ownlabs-dev/bote/blob/main/channels/mail/mail.go
     title: "channels/mail/mail.go"
 ---
 

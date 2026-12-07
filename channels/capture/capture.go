@@ -14,7 +14,7 @@ import (
 	"context"
 	"sync"
 
-	"github.com/danielgtmn/bote"
+	"github.com/ownlabs-dev/bote"
 )
 
 // Channel records every message it is given. It is safe for concurrent
