@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/bote-logo-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/images/bote-logo-dark.svg">
+  <img src="docs/images/bote-logo-dark.svg" alt="bote" height="56">
+</picture>
+
 # bote
 
 Sends messages from your Go app: through interchangeable channels behind
