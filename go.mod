@@ -7,7 +7,7 @@ require (
 	github.com/ownlabs-dev/ablage v0.5.0
 	github.com/ownlabs-dev/panzerschrank v0.2.0
 	github.com/wneessen/go-mail v0.8.2
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
